@@ -1,0 +1,1 @@
+* [Ссылка на модель PNG](https://github.com/Weasley8/Dmitry.github.io/blob/master/lr1/model.png)
